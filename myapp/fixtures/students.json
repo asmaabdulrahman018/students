@@ -1,0 +1,29 @@
+[
+  {
+    "model": "myapp.student",
+    "pk": 1,
+    "fields": {
+      "name": "Ali Ahmed",
+      "age": 21,
+      "image": "3.jpg"
+    }
+  },
+  {
+    "model": "myapp.student",
+    "pk": 2,
+    "fields": {
+      "name": "Sara Mohamed",
+      "age": 22,
+      "image": "2.jpg"
+    }
+  },
+  {
+    "model": "myapp.student",
+    "pk": 3,
+    "fields": {
+      "name": "Omar Hussein",
+      "age": 20,
+      "image": "1.jpg"
+    }
+  }
+]
